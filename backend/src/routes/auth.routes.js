@@ -171,15 +171,24 @@ router.get('/google/callback', authLimiter, async (req, res) => {
       return redirectAuthError(res, 'google_email_missing');
     }
 
+    const emailVerified = profile.email_verified === true;
+    if (!emailVerified) {
+      return redirectAuthError(res, 'email_not_verified');
+    }
+
     const user = upsertOAuthUser({
       provider: 'google',
       providerId: profile.sub,
       email: profile.email,
+      emailVerified,
       name: profile.name || profile.email.split('@')[0],
       avatarUrl: profile.picture || null,
     });
     return finishOAuthLogin(res, user);
-  } catch {
+  } catch (err) {
+    if (err?.code === 'EMAIL_NOT_VERIFIED') {
+      return redirectAuthError(res, 'email_not_verified');
+    }
     return redirectAuthError(res, 'google_error');
   }
 });
@@ -253,32 +262,37 @@ router.get('/github/callback', authLimiter, async (req, res) => {
       return redirectAuthError(res, 'github_profile_failed');
     }
 
-    let email = profile.email || '';
-    if (!email) {
-      const emailsRes = await fetch('https://api.github.com/user/emails', { headers: ghHeaders });
-      if (emailsRes.ok) {
-        const emails = await emailsRes.json();
-        const primaryVerified = Array.isArray(emails)
-          ? emails.find((e) => e.primary && e.verified) || emails.find((e) => e.verified) || emails[0]
-          : null;
+    let email = '';
+    let emailVerified = false;
+    const emailsRes = await fetch('https://api.github.com/user/emails', { headers: ghHeaders });
+    if (emailsRes.ok) {
+      const emails = await emailsRes.json();
+      if (Array.isArray(emails)) {
+        const primaryVerified = emails.find((e) => e.primary && e.verified) || emails.find((e) => e.verified);
         if (primaryVerified?.email) {
           email = primaryVerified.email;
+          emailVerified = true;
         }
       }
     }
     if (!email) {
       email = `${profile.login || profile.id}@users.noreply.github.com`;
+      emailVerified = false;
     }
 
     const user = upsertOAuthUser({
       provider: 'github',
       providerId: profile.id,
       email,
+      emailVerified,
       name: profile.name || profile.login || 'GitHub User',
       avatarUrl: profile.avatar_url || null,
     });
     return finishOAuthLogin(res, user);
-  } catch {
+  } catch (err) {
+    if (err?.code === 'EMAIL_NOT_VERIFIED') {
+      return redirectAuthError(res, 'email_not_verified');
+    }
     return redirectAuthError(res, 'github_error');
   }
 });

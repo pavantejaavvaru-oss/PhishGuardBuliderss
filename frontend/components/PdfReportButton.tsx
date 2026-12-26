@@ -1,6 +1,7 @@
 import { FileDown } from 'lucide-react';
 import { jsPDF } from 'jspdf';
 import type { ScanRecord } from '../types';
+import { RISK_BAND_ADVICE } from './ExplainablePanel';
 
 export function PdfReportButton({ scan }: { scan: ScanRecord }) {
   const handleExport = () => {
@@ -43,6 +44,7 @@ export function PdfReportButton({ scan }: { scan: ScanRecord }) {
       safe: [0, 255, 135],
     };
     const severityRgb = bandColors[scan.riskLevel] || [0, 255, 135];
+    const advice = RISK_BAND_ADVICE[scan.riskLevel] || RISK_BAND_ADVICE.safe;
 
     y = 98;
     addLine('1. Executive Summary', 13, [17, 24, 39], true);
@@ -55,6 +57,7 @@ export function PdfReportButton({ scan }: { scan: ScanRecord }) {
     doc.setFontSize(10);
     doc.text(`Heuristic Risk Score: ${scan.riskScore}/100 (${scan.riskLevel.toUpperCase()})`, left + 14, y);
     y += 16;
+    addLine(`Advice: ${advice}`, 9.5, [17, 24, 39], true);
     addLine(`Disclaimer: ${scan.indicators.heuristicDisclaimer}`, 9, [90, 96, 92]);
 
     y += 8;
@@ -77,9 +80,15 @@ export function PdfReportButton({ scan }: { scan: ScanRecord }) {
       addLine('Not checked (no public IP resolved or network lookup skipped by SSRF policy).', 9.5, [90, 96, 92]);
     }
 
+    // Order indicators to match ExplainablePanel on screen: triggered -> not checked -> clear
+    const triggered = scan.indicators.indicators.filter((i) => i.status === 'triggered');
+    const notChecked = scan.indicators.indicators.filter((i) => i.status === 'not checked' || i.status === 'unavailable');
+    const clear = scan.indicators.indicators.filter((i) => i.status === 'clear');
+    const orderedIndicators = [...triggered, ...notChecked, ...clear];
+
     y += 6;
     addLine('4. Explainable Phishing Indicators', 13, [17, 24, 39], true);
-    for (const ind of scan.indicators.indicators) {
+    for (const ind of orderedIndicators) {
       addLine(
         `[${ind.status.toUpperCase()}] ${ind.name} (+${ind.riskContribution}/${ind.maxContribution} pts, confidence: ${ind.confidence})`,
         9.5,

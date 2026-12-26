@@ -13,7 +13,7 @@ export function createUser({ email, name, passwordHash = 'oauth', provider = nul
   return { id, email: normalizedEmail, name: trimmedName, provider, avatarUrl, createdAt };
 }
 
-export function upsertOAuthUser({ provider, providerId, email, name, avatarUrl = null }) {
+export function upsertOAuthUser({ provider, providerId, email, emailVerified = false, name, avatarUrl = null }) {
   const byProvider = db
     .prepare('SELECT * FROM users WHERE provider = ? AND provider_id = ?')
     .get(provider, String(providerId));
@@ -37,6 +37,11 @@ export function upsertOAuthUser({ provider, providerId, email, name, avatarUrl =
   const normalizedEmail = email.toLowerCase().trim();
   const byEmail = db.prepare('SELECT * FROM users WHERE email = ?').get(normalizedEmail);
   if (byEmail) {
+    if (!emailVerified) {
+      const err = new Error('Cannot link account: email address is not verified by the OAuth provider.');
+      err.code = 'EMAIL_NOT_VERIFIED';
+      throw err;
+    }
     db.prepare('UPDATE users SET provider = ?, provider_id = ?, avatar_url = ?, name = ? WHERE id = ?').run(
       provider,
       String(providerId),

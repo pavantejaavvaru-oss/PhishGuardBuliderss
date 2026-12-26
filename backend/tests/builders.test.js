@@ -67,7 +67,7 @@ test('TC-05: http://192.0.2.45/verify/account.php returns score >= 60 with netwo
   assert.ok(result.riskScore >= 60);
   const dns = result.indicators.find((i) => i.id === 'dns_resolution_anomaly');
   assert.equal(dns?.status, 'not checked');
-  assert.equal(dns?.confidence, 'not checked');
+  assert.equal(dns?.confidence, 'Not applicable');
 });
 
 test('TC-06: https://example.test/redirect?url=http://127.0.0.1:8080/fake detects embedded target >= 40', () => {
@@ -97,8 +97,29 @@ test('TC-09 & defect regression: unchecked threat intel and DNS are labelled "no
   assert.equal(ipRep?.status, 'not checked');
   assert.equal(domRep?.status, 'not checked');
   assert.equal(dns?.status, 'not checked');
-  assert.equal(dns?.confidence, 'not checked');
+  assert.equal(ipRep?.confidence, 'Not applicable');
+  assert.equal(domRep?.confidence, 'Not applicable');
+  assert.equal(dns?.confidence, 'Not applicable');
   assert.equal(dns?.dataAvailability, 'not checked');
+});
+
+test('Phase 2.2: brand + credential/HTTP combo bonus is explained and capped at 100', () => {
+  const { result } = scoreUrlOffline('http://paypal-account-verify.test/login?urgent=1');
+  const combo = result.indicators.find((i) => i.id === 'brand_combo_bonus');
+  assert.equal(combo?.detected, true);
+  assert.equal(combo?.riskContribution, 15);
+  assert.ok(result.riskScore <= 100);
+});
+
+test('Phase 2.4: benign look-alike URLs stay Safe', () => {
+  for (const url of [
+    'https://www.example.com/sample/page-0',
+    'https://docs.example.org/help',
+    'https://accounts.google.com/signin',
+  ]) {
+    const { result } = scoreUrlOffline(url);
+    assert.equal(result.riskLevel, 'safe', `Expected Safe for ${url}, got ${result.riskScore}/${result.riskLevel}`);
+  }
 });
 
 test('TC-11: same domain scanned twice creates two records and reports no false change', () => {

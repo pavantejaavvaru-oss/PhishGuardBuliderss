@@ -1,5 +1,9 @@
 import crypto from 'node:crypto';
-import { validateSubmittedUrl, validateRedirectDestination } from '../security/ssrf.js';
+import http from 'node:http';
+import https from 'node:https';
+import net from 'node:net';
+import { validateSubmittedUrl, validateRedirectDestination, isPrivateOrReservedIP } from '../security/ssrf.js';
+import { maskSensitiveUrl, maskSensitiveText } from '../security/privacy.js';
 import { performSafeDnsLookup, parseDomainHierarchy } from './dns.service.js';
 import { retrieveIpIntelligence } from './ipIntel.service.js';
 import { queryThreatIntelligence } from './threatIntel.service.js';
@@ -12,66 +16,109 @@ import { findSimilarReferenceExamples } from './reference.service.js';
 
 /**
  * Safely checks whether a URL returns an HTTP redirect WITHOUT following it
- * and WITHOUT opening it in a browser. Only runs if DNS resolved to public IPs.
+ * and WITHOUT opening it in a browser. Pins the outgoing socket strictly to
+ * an already-validated public IP to eliminate DNS-rebinding TOCTOU windows.
  */
 async function inspectRedirectSafely(normalizedUrl, dnsResult, timeoutMs = 3000) {
-  if (dnsResult.dnsRebindingBlocked || (dnsResult.aRecords.length === 0 && dnsResult.aaaaRecords.length === 0)) {
+  const candidates = [...(dnsResult.aRecords || []), ...(dnsResult.aaaaRecords || [])].filter(
+    (ip) => !isPrivateOrReservedIP(ip)
+  );
+  if (dnsResult.dnsRebindingBlocked || candidates.length === 0) {
     return {
       checked: false,
       redirected: false,
       destination: null,
       destinationSafe: null,
+      pinnedIp: null,
       note: 'Skipped HTTP redirect probe (no public IP or blocked by SSRF/DNS rebinding guard).',
     };
   }
 
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  try {
-    const res = await fetch(normalizedUrl, {
-      method: 'HEAD',
-      redirect: 'manual',
-      signal: controller.signal,
-      headers: { 'User-Agent': 'PhishGuard-Security-Scanner/2.0' },
-    });
-    const location = res.headers.get('location');
-    if (res.status >= 300 && res.status < 400 && location) {
-      let resolvedTarget;
-      try {
-        resolvedTarget = new URL(location, normalizedUrl).toString();
-      } catch {
-        resolvedTarget = location;
+  const parsed = new URL(normalizedUrl);
+  const pinnedIp = candidates[0];
+  const pinnedFamily = net.isIP(pinnedIp) === 6 ? 6 : 4;
+  const isHttps = parsed.protocol === 'https:';
+  const transport = isHttps ? https : http;
+  const port = parsed.port ? Number(parsed.port) : isHttps ? 443 : 80;
+  const reqPath = `${parsed.pathname || '/'}${parsed.search || ''}`;
+
+  return new Promise((resolve) => {
+    const req = transport.request(
+      {
+        hostname: parsed.hostname,
+        port,
+        path: reqPath,
+        method: 'HEAD',
+        timeout: timeoutMs,
+        headers: {
+          Host: parsed.host,
+          'User-Agent': 'PhishGuard-Security-Scanner/2.0',
+        },
+        // Pin DNS resolution strictly to the previously validated public IP
+        lookup: (_host, _opts, cb) => cb(null, pinnedIp, pinnedFamily),
+        ...(isHttps ? { servername: parsed.hostname.replace(/^\[|\]$/g, '') } : {}),
+      },
+      (res) => {
+        res.resume();
+        const statusCode = res.statusCode || 0;
+        const location = res.headers.location;
+        if (statusCode >= 300 && statusCode < 400 && location) {
+          let resolvedTarget;
+          try {
+            resolvedTarget = new URL(location, normalizedUrl).toString();
+          } catch {
+            resolvedTarget = location;
+          }
+          const validation = validateRedirectDestination(resolvedTarget);
+          resolve({
+            checked: true,
+            statusCode,
+            redirected: true,
+            destination: maskSensitiveUrl(resolvedTarget),
+            destinationSafe: validation.safe,
+            pinnedIp,
+            validationNote: validation.safe ? 'Redirect destination passed SSRF validation.' : validation.reason,
+            note: 'Redirect inspected via HEAD with pinned public IP without following.',
+          });
+          return;
+        }
+        resolve({
+          checked: true,
+          statusCode,
+          redirected: false,
+          destination: null,
+          destinationSafe: true,
+          pinnedIp,
+          note: `HTTP ${statusCode} (no redirect).`,
+        });
       }
-      const validation = validateRedirectDestination(resolvedTarget);
-      return {
-        checked: true,
-        statusCode: res.status,
-        redirected: true,
-        destination: resolvedTarget,
-        destinationSafe: validation.safe,
-        validationNote: validation.safe ? 'Redirect destination passed SSRF validation.' : validation.reason,
-        note: 'Redirect inspected via HEAD without following.',
-      };
-    }
-    return {
-      checked: true,
-      statusCode: res.status,
-      redirected: false,
-      destination: null,
-      destinationSafe: true,
-      note: `HTTP ${res.status} (no redirect).`,
-    };
-  } catch (err) {
-    return {
-      checked: false,
-      redirected: false,
-      destination: null,
-      destinationSafe: null,
-      note: `Redirect probe skipped or timed out (${err.name === 'AbortError' ? 'timeout' : 'unreachable'}).`,
-    };
-  } finally {
-    clearTimeout(timer);
-  }
+    );
+
+    req.on('timeout', () => {
+      req.destroy();
+      resolve({
+        checked: false,
+        redirected: false,
+        destination: null,
+        destinationSafe: null,
+        pinnedIp,
+        note: 'Redirect probe timed out.',
+      });
+    });
+
+    req.on('error', () => {
+      resolve({
+        checked: false,
+        redirected: false,
+        destination: null,
+        destinationSafe: null,
+        pinnedIp,
+        note: 'Redirect probe unreachable.',
+      });
+    });
+
+    req.end();
+  });
 }
 
 export async function runSecurityScan(rawUrl, { checkRedirects = false, userId = null } = {}) {
@@ -84,6 +131,8 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
   }
 
   const { parsed, normalizedUrl, hostname, protocol, isPrivateOrInternalHost, ssrfBlockReason } = urlValidation;
+  const maskedUrl = maskSensitiveUrl(rawUrl.trim());
+  const maskedNormalizedUrl = maskSensitiveUrl(normalizedUrl);
   const dnsTimeoutMs = Number(getSetting('dns_timeout_ms')) || 4000;
   const apiTimeoutMs = Number(getSetting('api_timeout_ms')) || 5000;
 
@@ -115,7 +164,7 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
       providers: [
         { provider: 'VirusTotal', target: hierarchy.submittedDomain, available: false, status: 'not checked', reputation: 'not checked', summary: 'VirusTotal not checked (network skipped by SSRF policy).' },
         { provider: 'AbuseIPDB', target: null, available: false, status: 'not checked', reputation: 'not checked', summary: 'AbuseIPDB not checked (network skipped by SSRF policy).' },
-        { provider: 'Google Safe Browsing', target: normalizedUrl, available: false, status: 'not checked', reputation: 'not checked', summary: 'Safe Browsing not checked (network skipped by SSRF policy).' },
+        { provider: 'Google Safe Browsing', target: maskedNormalizedUrl, available: false, status: 'not checked', reputation: 'not checked', summary: 'Safe Browsing not checked (network skipped by SSRF policy).' },
       ],
       configuredCount: 0,
       availableCount: 0,
@@ -147,7 +196,7 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
     [ipIntel, threatIntel, redirectInfo] = await Promise.all([
       allPublicIps.length > 0 ? retrieveIpIntelligence(allPublicIps, apiTimeoutMs) : Promise.resolve([]),
       queryThreatIntelligence({
-        url: normalizedUrl,
+        url: maskedNormalizedUrl,
         domain: dnsResult.submittedDomain,
         ips: allPublicIps,
         timeoutMs: apiTimeoutMs,
@@ -166,13 +215,22 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
 
   const allPublicIps = [...dnsResult.aRecords, ...dnsResult.aaaaRecords];
 
-  // 6 & 8. Analyze phishing indicators & calculate explainable risk score
-  const indicators = evaluateExplainableIndicators({
+  // 6 & 8. Analyze phishing indicators on ORIGINAL URL in memory, then mask any echoed secrets
+  const rawIndicators = evaluateExplainableIndicators({
     parsedUrl: parsed,
     dnsResult,
     ipIntel,
     threatIntel,
   });
+
+  const indicators = {
+    ...rawIndicators,
+    indicators: rawIndicators.indicators.map((ind) => ({
+      ...ind,
+      explanation: maskSensitiveText(ind.explanation),
+      evidence: (ind.evidence || []).map((ev) => maskSensitiveText(ev)),
+    })),
+  };
 
   // Build Domain-IP Relationship Graph strictly from observed DNS & IP intel
   const relationshipGraph = buildRelationshipGraph({
@@ -187,8 +245,8 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
   const scanRecord = {
     id: scanId,
     userId,
-    url: rawUrl.trim(),
-    normalizedUrl,
+    url: maskedUrl,
+    normalizedUrl: maskedNormalizedUrl,
     submittedDomain: dnsResult.submittedDomain,
     rootDomain: dnsResult.rootDomain,
     subdomains: dnsResult.subdomains,
@@ -205,7 +263,7 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
     createdAt,
   };
 
-  // 9. Persist scan and historical observation
+  // 9. Persist masked scan and historical observation
   saveScanRecord(scanRecord);
 
   const primaryIp = ipIntel.find((i) => i.dataAvailable) || ipIntel[0] || null;
@@ -232,7 +290,7 @@ export async function runSecurityScan(rawUrl, { checkRedirects = false, userId =
       type: 'scan',
       scanId,
       domain: dnsResult.submittedDomain,
-      url: normalizedUrl,
+      url: maskedNormalizedUrl,
       riskScore: indicators.riskScore,
       riskLevel: indicators.riskLevel,
       timestamp: createdAt,

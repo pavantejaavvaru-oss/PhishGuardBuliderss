@@ -11,10 +11,10 @@ import { evaluateExplainableIndicators } from '../src/services/explainableDetect
 import { runSecurityScan } from '../src/services/scan.service.js';
 import { buildRelationshipGraph } from '../src/services/relationship.service.js';
 import { saveScanRecord, saveObservationRecord, listScans, countScans, getDashboardAggregations, getScanById, listObservedDomains } from '../src/db/database.js';
-import { createUser, createSession, findSessionByTokenHash } from '../src/db/user.repository.js';
+import { createUser, upsertOAuthUser, createSession, findSessionByTokenHash } from '../src/db/user.repository.js';
 import { buildDomainTimeline } from '../src/services/timeline.service.js';
 import { getUserRecentActivity, getCachedJson, setCachedJson, isRedisConnected } from '../src/services/cache.service.js';
-import bcrypt from 'bcryptjs';
+import { maskSensitiveUrl } from '../src/security/privacy.js';
 
 test('SSRF protection blocks private, loopback, metadata IPs and unsafe schemes', () => {
   assert.equal(isPrivateOrReservedIP('127.0.0.1'), true);
@@ -193,11 +193,9 @@ test('Timeline reports changes only when stored observations differ', () => {
 test('User isolation and auth/cache fallback work with Redis stopped', async () => {
   const emailA = `usera-${crypto.randomUUID().slice(0, 6)}@example.test`;
   const emailB = `userb-${crypto.randomUUID().slice(0, 6)}@example.test`;
-  const hash = await bcrypt.hash('TestPass123!', 10);
-  const userA = createUser({ email: emailA, name: 'User A', passwordHash: hash });
-  const userB = createUser({ email: emailB, name: 'User B', passwordHash: hash });
+  const userA = createUser({ email: emailA, name: 'User A', passwordHash: 'oauth', provider: 'google', providerId: `g-${crypto.randomUUID()}` });
+  const userB = createUser({ email: emailB, name: 'User B', passwordHash: 'oauth', provider: 'github', providerId: `gh-${crypto.randomUUID()}` });
 
-  assert.equal(await bcrypt.compare('TestPass123!', hash), true);
   const tokenHash = crypto.createHash('sha256').update(`sample-token-${crypto.randomUUID()}`).digest('hex');
   createSession({ userId: userA.id, tokenHash, expiresAt: new Date(Date.now() + 60000).toISOString() });
   assert.equal(findSessionByTokenHash(tokenHash)?.user_id, userA.id);
@@ -348,4 +346,55 @@ test('Dashboard SQL aggregations remain exact beyond 500 scans and are fast', as
   assert.equal(agg.bands.safe, 120);
   assert.equal(agg.scansToday, totalToInsert);
   assert.ok(elapsedMs < 200, `Expected dashboard SQL aggregation < 200ms, got ${elapsedMs.toFixed(1)}ms`);
+});
+
+test('Phase 1.1: OAuth account linking refuses unverified email addresses', () => {
+  const email = `oauth-verify-${crypto.randomUUID().slice(0, 6)}@example.test`;
+  const existing = createUser({ email, name: 'Original Owner', provider: 'google', providerId: `g-${crypto.randomUUID()}` });
+
+  assert.throws(
+    () =>
+      upsertOAuthUser({
+        provider: 'github',
+        providerId: `gh-unverified-${crypto.randomUUID()}`,
+        email,
+        emailVerified: false,
+        name: 'Attacker',
+      }),
+    (err) => err.code === 'EMAIL_NOT_VERIFIED'
+  );
+
+  const linked = upsertOAuthUser({
+    provider: 'github',
+    providerId: `gh-verified-${crypto.randomUUID()}`,
+    email,
+    emailVerified: true,
+    name: 'Verified Owner',
+  });
+  assert.equal(linked.id, existing.id);
+});
+
+test('Phase 1.2: maskSensitiveUrl redacts credentials, tokens, passwords, keys, and emails', () => {
+  const raw = 'https://alice:secretpass@example.test/reset?token=tok123&password=pw456&api_key=key789&email=alice@example.org&page=1';
+  const masked = maskSensitiveUrl(raw);
+  assert.ok(!masked.includes('alice:secretpass'), `userinfo leaked: ${masked}`);
+  assert.ok(!masked.includes('tok123'), `token leaked: ${masked}`);
+  assert.ok(!masked.includes('pw456'), `password leaked: ${masked}`);
+  assert.ok(!masked.includes('key789'), `api_key leaked: ${masked}`);
+  assert.ok(!masked.includes('alice@example.org'), `email leaked: ${masked}`);
+  assert.ok(masked.includes('page=1'), `non-sensitive param lost: ${masked}`);
+});
+
+test('Phase 1.2: scan persists and returns masked URL while scoring original URL in memory', async () => {
+  const raw = 'http://user:pass123@192.0.2.45/verify/account.php?token=secretTok999&email=victim@example.test';
+  const result = await runSecurityScan(raw);
+  assert.ok(result.riskScore >= 60, `Expected >= 60 score from original URL, got ${result.riskScore}`);
+  assert.ok(!result.url.includes('pass123'));
+  assert.ok(!result.url.includes('secretTok999'));
+  assert.ok(!result.url.includes('victim@example.test'));
+  assert.ok(!result.normalizedUrl.includes('secretTok999'));
+  const saved = getScanById(result.id);
+  assert.ok(!saved.url.includes('secretTok999'));
+  assert.ok(!saved.normalizedUrl.includes('victim@example.test'));
+  assert.ok(!JSON.stringify(saved.indicators).includes('secretTok999'));
 });

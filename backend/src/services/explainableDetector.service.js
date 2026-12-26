@@ -36,10 +36,11 @@ const PROTECTED_BRANDS = [
 ];
 
 const CREDENTIAL_AND_URGENCY_TOKENS = [
-  'login', 'signin', 'verify', 'verification', 'secure', 'account', 'update',
-  'confirm', 'suspend', 'locked', 'wallet', 'password', 'billing', 'invoice',
-  'auth', 'urgent', 'immediately', 'expire', 'alert', 'recover', 'unlock',
-  'redirect', 'fake', 'credential',
+  'login', 'signin', 'verify', 'verification', 'secure', 'security', 'account',
+  'update', 'confirm', 'suspend', 'locked', 'wallet', 'password', 'billing',
+  'invoice', 'auth', 'urgent', 'immediately', 'expire', 'alert', 'recover',
+  'restore', 'validate', 'identity', 'reset', 'unlock', 'redirect', 'fake',
+  'credential',
 ];
 
 const DATASET_ARTEFACT_TLDS = new Set(['test', 'invalid', 'example', 'localhost']);
@@ -303,11 +304,22 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
     dataAvailability: 'available',
   });
 
-  // 10. Credential & urgency words, @ obfuscation, very long URL
-  const matchedTokens = CREDENTIAL_AND_URGENCY_TOKENS.filter((t) => fullPathAndQuery.includes(t));
+  // 10. Credential & urgency words (path, query & non-official hostname), @ obfuscation, very long URL
+  const pathMatched = CREDENTIAL_AND_URGENCY_TOKENS.filter((t) => fullPathAndQuery.includes(t));
+  const isOfficialBrandDomain = PROTECTED_BRANDS.some((entry) => entry.official.includes(rootDomain));
+  const hostMatched =
+    !isIpHost && !isOfficialBrandDomain
+      ? CREDENTIAL_AND_URGENCY_TOKENS.filter((t) => hostname.includes(t) && !pathMatched.includes(t))
+      : [];
+  const matchedTokens = [...pathMatched, ...hostMatched];
   const hasAtSymbol = parsedUrl.href.includes('@');
   const isLongUrl = parsedUrl.href.length > 100;
-  const tokenPoints = Math.min(20, matchedTokens.length * 10);
+  // Require 2+ matched tokens when triggered solely by generic host keywords, so benign single-word pages stay Safe
+  const tokenPoints = pathMatched.length > 0
+    ? Math.min(20, matchedTokens.length * 10)
+    : hostMatched.length >= 2
+    ? Math.min(20, hostMatched.length * 8)
+    : 0;
   const atPoints = hasAtSymbol ? 18 : 0;
   const longPoints = isLongUrl ? 10 : 0;
   const structurePoints = Math.min(28, tokenPoints + atPoints + longPoints);
@@ -332,6 +344,31 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
     dataAvailability: 'available',
   });
 
+  // 10b. Brand impersonation / lookalike combination bonus (with credential words or plain HTTP)
+  const hasBrandSignal = Boolean(typoMatch || brandImpersonation);
+  const comboTriggered = hasBrandSignal && (structureTriggered || isHttp);
+  const comboReasons = [];
+  if (comboTriggered) {
+    if (structureTriggered) comboReasons.push('credential/urgency keywords');
+    if (isHttp) comboReasons.push('unencrypted HTTP');
+  }
+  indicators.push({
+    id: 'brand_combo_bonus',
+    name: 'Brand + credential/HTTP combination bonus',
+    detected: comboTriggered,
+    status: comboTriggered ? 'triggered' : 'clear',
+    explanation: comboTriggered
+      ? `Elevated risk: brand impersonation/lookalike combined with ${comboReasons.join(' and ')}.`
+      : 'No combination of brand impersonation with credential words or plain HTTP was detected.',
+    riskContribution: comboTriggered ? 15 : 0,
+    maxContribution: 15,
+    evidence: comboTriggered
+      ? [`Brand signal: ${typoMatch?.brand || brandImpersonation}`, `Combined with: ${comboReasons.join(', ')}`]
+      : ['Combination condition not met'],
+    confidence: comboTriggered ? 'high' : 'medium',
+    dataAvailability: 'available',
+  });
+
   // 11. External threat intel (AbuseIPDB, VirusTotal, Safe Browsing) — "not checked" when unconfigured
   const abuseProvider = threatIntel.providers?.find((p) => p.provider === 'AbuseIPDB');
   const ipMalicious = abuseProvider?.available && (abuseProvider.reputation === 'malicious' || abuseProvider.reputation === 'suspicious');
@@ -349,7 +386,7 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
     riskContribution: ipPoints,
     maxContribution: 22,
     evidence: [abuseProvider?.summary || 'AbuseIPDB: not checked'],
-    confidence: abuseProvider?.available ? 'high' : 'not checked',
+    confidence: abuseProvider?.available ? 'high' : 'Not applicable',
     dataAvailability: abuseProvider?.available ? 'available' : 'not checked',
   });
 
@@ -382,7 +419,7 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
       vtProvider?.summary || 'VirusTotal: not checked',
       sbProvider?.summary || 'Safe Browsing: not checked',
     ],
-    confidence: domainFeedAvailable ? 'high' : 'not checked',
+    confidence: domainFeedAvailable ? 'high' : 'Not applicable',
     dataAvailability: domainFeedAvailable ? 'available' : 'not checked',
   });
 
@@ -419,7 +456,7 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
         ? [`Blocked private IPs: ${dnsResult.blockedPrivateIps.join(', ')}`]
         : []),
     ],
-    confidence: dnsNotChecked ? 'not checked' : 'high',
+    confidence: dnsNotChecked ? 'Not applicable' : 'high',
     dataAvailability: dnsNotChecked ? 'not checked' : 'available',
   });
 

@@ -36,4 +36,16 @@ test('TC-10: PdfReportButton always numbers sections 1..5 sequentially without s
   const idxIf = pdfBtn.indexOf('if (scan.ipIntel.length > 0)');
   const idxSec3 = pdfBtn.indexOf("'3. IP Intelligence'");
   assert.ok(idxSec3 > -1 && idxSec3 < idxIf, 'Section 3 heading must be rendered unconditionally before the if(ipIntel.length > 0) block');
+  assert.ok(pdfBtn.includes('RISK_BAND_ADVICE'), 'PDF should include matching risk band advice line');
+  assert.ok(pdfBtn.includes('[...triggered, ...notChecked, ...clear]'), 'PDF indicator order must match screen');
+});
+
+test('Phase 3: ExplainablePanel shows band advice, orders triggered first, keeps not checked visible, and collapses clear', () => {
+  const panel = fs.readFileSync(path.join(rootDir, 'components', 'ExplainablePanel.tsx'), 'utf8');
+  for (const band of ['safe:', 'low:', 'medium:', 'high:', 'critical:']) {
+    assert.ok(panel.includes(band), `Missing advice line for band ${band}`);
+  }
+  assert.ok(panel.includes('<details'), 'Clear indicators must be collapsed in a <details> section');
+  assert.ok(panel.includes('triggered.map'), 'Triggered indicators must render');
+  assert.ok(panel.includes('notChecked.map'), 'Not checked indicators must stay visible');
 });
