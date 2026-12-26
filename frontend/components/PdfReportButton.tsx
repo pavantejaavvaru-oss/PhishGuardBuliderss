@@ -64,15 +64,17 @@ export function PdfReportButton({ scan }: { scan: ScanRecord }) {
     addLine(`NS Records: ${scan.dns.nsRecords.join(', ') || 'None'}`, 10);
     addLine(`MX Records: ${scan.dns.mxRecords.join(', ') || 'None'}`, 10);
 
+    y += 6;
+    addLine('3. IP Intelligence', 13, [17, 24, 39], true);
     if (scan.ipIntel.length > 0) {
-      y += 6;
-      addLine('3. IP Intelligence', 13, [17, 24, 39], true);
       for (const ip of scan.ipIntel) {
         addLine(
           `${ip.ip} (${ip.version}) — ASN: ${ip.asn || 'N/A'} | Hosting: ${ip.hostingProvider || 'N/A'} | Location: ${ip.city || ''}, ${ip.country || 'N/A'}`,
           9.5
         );
       }
+    } else {
+      addLine('Not checked (no public IP resolved or network lookup skipped by SSRF policy).', 9.5, [90, 96, 92]);
     }
 
     y += 6;

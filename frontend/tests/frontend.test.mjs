@@ -27,3 +27,13 @@ test('built dist/index.html exists and includes inline SVG shield backdrop', () 
   assert.ok(html.includes('pg-bg-shield'), 'Missing inline SVG shield backdrop');
   assert.ok(html.includes('pg-scan-line'), 'Missing scan line element');
 });
+
+test('TC-10: PdfReportButton always numbers sections 1..5 sequentially without skipping 3', () => {
+  const pdfBtn = fs.readFileSync(path.join(rootDir, 'components', 'PdfReportButton.tsx'), 'utf8');
+  for (const label of ['1. Executive Summary', '2. DNS & Infrastructure Observations', '3. IP Intelligence', '4. Explainable Phishing Indicators', '5. Threat Intelligence Feeds']) {
+    assert.ok(pdfBtn.includes(label), `Missing section ${label}`);
+  }
+  const idxIf = pdfBtn.indexOf('if (scan.ipIntel.length > 0)');
+  const idxSec3 = pdfBtn.indexOf("'3. IP Intelligence'");
+  assert.ok(idxSec3 > -1 && idxSec3 < idxIf, 'Section 3 heading must be rendered unconditionally before the if(ipIntel.length > 0) block');
+});

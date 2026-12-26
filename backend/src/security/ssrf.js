@@ -159,6 +159,9 @@ export function validateSubmittedUrl(rawInput) {
 
   const isLocalHost = LOCAL_HOSTNAMES.has(hostname) || BLOCKED_SUFFIXES.some((s) => hostname.endsWith(s));
   const isIpLike = Boolean(net.isIP(hostname) || normalizeIPv4Candidate(hostname));
+  if (!isLocalHost && !isIpLike && !hostname.includes('.')) {
+    return { valid: false, error: 'Invalid URL syntax: hostname must include a domain dot or be a valid IP.' };
+  }
   const isPrivateIp = isIpLike && isPrivateOrReservedIP(hostname);
   const ssrfBlockReason = isLocalHost
     ? `SSRF Protection: Local or internal hostname "${hostname}" is blocked from network requests.`

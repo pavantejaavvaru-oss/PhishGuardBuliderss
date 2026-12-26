@@ -1,0 +1,26 @@
+PhishGuard BUILDERS Round — Latest Verified Output (2026-12-26)
+
+=== PYTHON 3.14.4 CSV IMPORT & EVALUATION ===
+Import run 1: Import complete: inserted=900, rejected=0
+Import run 2: Import complete: inserted=0, rejected=900
+
+Dataset Level    |     Safe |      Low |   Medium |     High | Critical | Total
+-------------------------------------------------------------------------------
+benign_reference |      300 |        0 |        0 |        0 |        0 |   300
+critical         |       14 |       23 |       32 |       81 |        0 |   150
+high             |       23 |       23 |       89 |       15 |        0 |   150
+low              |       30 |       60 |       60 |        0 |        0 |   150
+medium           |       30 |       30 |       90 |        0 |        0 |   150
+Total evaluated: 900, Exact band mismatches: 735 (includes 300 benign_reference vs Safe label string)
+
+=== SECRET SCAN (BOTH REPOS & GIT HISTORY) ===
+backend: historyHits=0, trackedFileHits=0, sensitiveTrackedFiles=0
+frontend: historyHits=0, trackedFileHits=0, sensitiveTrackedFiles=0
+
+=== BACKEND TESTS & AUDIT ===
+tests 21 | pass 21 | fail 0 | duration_ms 3497.7239
+npm audit: found 0 vulnerabilities
+
+=== FRONTEND TESTS & AUDIT ===
+tests 4 | pass 4 | fail 0 | duration_ms 826.6403
+npm audit: found 0 vulnerabilities

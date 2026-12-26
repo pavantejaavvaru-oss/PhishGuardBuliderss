@@ -1,22 +1,12 @@
 # PhishGuard Backend
 
-Express + Node.js (`node:sqlite`) API for PhishGuard — Cybersecurity Threat Intelligence & Explainable Phishing Detection Platform.
+Express + Node.js (`node:sqlite`) API for **PhishGuard** — an explainable phishing URL detection & threat intelligence platform. It warns users with weighted heuristic indicators and never opens or renders submitted URLs.
 
-## Structure
-- `src/index.js` — Express server, CORS, cookie sessions, rate limiting, SSE (`/api/events`), API routes
-- `src/db/database.js` — Main SQLite database (`data/phishguard.db`: `users`, `sessions`, `scans`, `scan_indicators`, `domain_observations`, `settings`)
-- `src/db/user.repository.js` — User and session queries
-- `src/db/reference.db.js` — Read-only SQLite reader for `data/reference.sqlite`
-- `src/middleware/auth.middleware.js` — HttpOnly `pg_session` cookie authentication
-- `src/routes/auth.routes.js` — `/api/auth/register`, `/login`, `/logout`, `/me`
-- `src/routes/reference.routes.js` — `/api/reference` (search, filter, paginate synthetic examples)
-- `src/security/ssrf.js` — SSRF & private/reserved IP protection
-- `src/services/` — DNS lookup, IP intel, threat intel feeds, 5-band lexical + explainable detector, relationship graph, timeline, cache (Redis with in-memory fallback), reference matcher
-- `python/import_csv.py` — Validates and idempotently imports CSV into `data/reference.sqlite`
-- `python/evaluate.py` — Offline evaluation of reference URLs against the Node scorer
-- `python/data/` — Place `synthetic_phishing_url_dataset_900.csv` here
-- `temp/` — Temporary and generated files (ignored by git, `.gitkeep` kept)
-- `tests/scanner.test.js` — `node:test` unit test suite
+## Stack
+- Node.js ESM + Express 4 (`cors`, `helmet` CSP, `cookie-parser`, `express-rate-limit`)
+- SQLite (`node:sqlite`, WAL mode + `busy_timeout=5000`)
+- Optional Redis (`ioredis`) with automatic in-memory TTL fallback
+- Python 3 stdlib scripts (`import_csv.py`, `evaluate.py`) for synthetic reference data
 
 ## Setup
 ```bash
@@ -24,20 +14,44 @@ cp .env.example .env
 npm install
 ```
 
-## Optional: Reference Dataset Import & Evaluation
+### Environment Variables (`backend/.env`)
+| Variable | Purpose |
+|---|---|
+| `PORT` | API port (default `3001`) |
+| `BACKEND_URL` | Public/local backend URL for OAuth callbacks |
+| `FRONTEND_URL` | Allowed CORS/CSRF origin (default `http://localhost:4173`) |
+| `REDIS_URL` | Optional Redis connection URL (leave empty for in-memory fallback) |
+| `REDIS_NAMESPACE` | Optional cache key prefix (default `phishguard`) |
+| `DB_PATH` | Optional SQLite path override (used for isolated tests) |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Google OAuth 2.0 credentials |
+| `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` | GitHub OAuth 2.0 credentials |
+| `VIRUSTOTAL_API_KEY` / `ABUSEIPDB_API_KEY` / `SAFE_BROWSING_API_KEY` / `IPINFO_TOKEN` | Optional external threat intel keys |
+
+## Run & Test
+```bash
+npm start   # starts API on http://localhost:3001
+npm run dev # watch mode
+npm test    # runs 21/21 unit, regression & API integration tests
+```
+
+## API Endpoints
+- `GET /api/health` — service health, Redis & reference DB flags
+- `GET /api/auth/providers`, `/google`, `/google/callback`, `/github`, `/github/callback`, `/me`, `POST /api/auth/logout`
+- `POST /api/scan` — lexical + SSRF-safe DNS/IP/intel scan (rate limited: 30 req/min)
+- `GET /api/scans?limit=&page=` & `GET /api/scans/:id` — paginated user-scoped scan history
+- `GET /api/dashboard`, `/api/ip-intel`, `/api/timeline`, `/api/timeline/:domain`, `/api/activity`, `/api/events` (SSE)
+- `GET /api/reference` — read-only synthetic reference examples
+- `GET /api/settings`, `PUT /api/settings` — API keys & timeout settings
+
+## Dataset Source (Synthetic)
+Place `synthetic_phishing_url_dataset_900.csv` (900 synthetic rows: reserved test domains and documentation IPs) in `python/data/`, then run:
 ```bash
 python python/import_csv.py
 python python/evaluate.py
 ```
+Reference rows are never counted in user statistics and never used as a blocklist.
 
-## Run
-```bash
-npm start
-# or with watch mode:
-npm run dev
-```
-
-## Test
-```bash
-npm test
-```
+## Limitations
+- Risk score is a heuristic assessment (0–100 across `Safe`, `Low`, `Medium`, `High`, `Critical`), not a guaranteed verdict.
+- Without external API keys, threat intelligence feeds report `"not checked"`, never `"clean"`.
+- Suspicious URLs are never rendered or opened in a browser.

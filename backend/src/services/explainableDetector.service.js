@@ -389,18 +389,25 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
   // 12. DNS resolution & rebinding check (skip penalty for dataset artefact TLDs like .test / .invalid)
   const isDatasetTld = DATASET_ARTEFACT_TLDS.has(tld);
   const dnsRebinding = Boolean(dnsResult.dnsRebindingBlocked);
+  const dnsNotChecked =
+    dnsResult.lookupStatus === 'skipped_ssrf' ||
+    dnsResult.lookupStatus === 'offline' ||
+    !dnsResult.lookupStatus ||
+    isDatasetTld;
   const dnsPoints = dnsRebinding ? 15 : 0;
   indicators.push({
     id: 'dns_resolution_anomaly',
     name: 'DNS resolution & SSRF/rebinding check',
     detected: dnsRebinding,
-    status: dnsResult.lookupStatus === 'skipped_ssrf' || isDatasetTld ? 'not checked' : dnsRebinding ? 'triggered' : 'clear',
+    status: dnsNotChecked ? 'not checked' : dnsRebinding ? 'triggered' : 'clear',
     explanation: dnsRebinding
       ? 'Domain resolved to private/reserved IP space, triggering DNS rebinding protection.'
       : dnsResult.lookupStatus === 'skipped_ssrf'
       ? 'Network DNS lookup skipped by SSRF policy (private/reserved/local host); lexical score computed.'
       : isDatasetTld
       ? `DNS lookup not applicable for reserved TLD ".${tld}".`
+      : dnsNotChecked
+      ? 'DNS lookup was not checked.'
       : dnsResult.lookupStatus === 'unresolved'
       ? 'Domain did not resolve to any public A or AAAA records.'
       : `Domain resolved to ${(dnsResult.aRecords || []).length} IPv4 and ${(dnsResult.aaaaRecords || []).length} IPv6 public address(es).`,
@@ -412,8 +419,8 @@ export function evaluateExplainableIndicators({ parsedUrl, dnsResult = {}, threa
         ? [`Blocked private IPs: ${dnsResult.blockedPrivateIps.join(', ')}`]
         : []),
     ],
-    confidence: dnsResult.lookupStatus === 'skipped_ssrf' ? 'not checked' : 'high',
-    dataAvailability: dnsResult.lookupStatus === 'skipped_ssrf' ? 'not checked' : 'available',
+    confidence: dnsNotChecked ? 'not checked' : 'high',
+    dataAvailability: dnsNotChecked ? 'not checked' : 'available',
   });
 
   const rawScore = indicators.reduce((sum, ind) => sum + ind.riskContribution, 0);

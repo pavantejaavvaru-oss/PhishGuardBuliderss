@@ -1,0 +1,901 @@
+url,label,risk_level,pattern,is_synthetic,notes
+http://restore-wallet-notice.test/identity/restore?sample=1,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=2,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=3,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=4,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=5,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=6,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=7,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=8,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=9,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=10,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=11,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=12,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=13,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=14,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=15,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=16,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=17,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=18,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=19,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=20,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=21,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=22,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=23,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=24,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=25,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=26,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=27,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=28,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=29,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=30,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=31,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=32,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=33,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=34,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=35,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=36,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=37,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=38,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=39,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=40,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=41,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=42,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=43,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=44,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=45,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=46,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=47,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=48,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=49,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=50,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=51,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=52,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=53,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=54,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=55,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=56,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=57,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=58,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=59,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=60,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=61,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=62,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=63,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=64,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=65,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=66,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=67,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=68,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=69,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=70,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=71,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=72,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=73,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=74,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=75,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=76,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=77,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=78,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=79,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=80,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=81,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=82,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=83,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=84,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=85,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=86,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=87,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=88,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=89,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=90,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=91,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=92,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=93,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=94,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=95,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=96,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=97,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=98,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=99,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=100,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=101,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=102,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=103,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=104,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=105,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=106,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=107,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=108,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=109,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=110,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=111,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=112,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=113,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=114,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=115,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=116,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=117,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=118,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=119,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=120,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=121,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=122,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=123,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=124,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=125,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=126,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=127,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=128,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=129,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=130,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=131,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=132,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=133,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=134,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=135,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=136,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=137,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=138,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=139,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=140,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=141,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=142,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=143,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=144,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=145,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://restore-wallet-notice.test/identity/restore?sample=146,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://recover-netf1ix-notice.test/account/verify?sample=147,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-notice.test/password/reset?sample=148,1,low,unusual-keyword,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://confirm-micros0ft-notice.test/security/check?sample=149,1,low,long-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://review-social-account-notice.test/user/validate?sample=150,1,low,account-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=151,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=152,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=153,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=154,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=155,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=156,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=157,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=158,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=159,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=160,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=161,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=162,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=163,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=164,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=165,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=166,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=167,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=168,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=169,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=170,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=171,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=172,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=173,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=174,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=175,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=176,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=177,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=178,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=179,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=180,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=181,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=182,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=183,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=184,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=185,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=186,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=187,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=188,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=189,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=190,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=191,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=192,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=193,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=194,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=195,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=196,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=197,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=198,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=199,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=200,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=201,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=202,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=203,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=204,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=205,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=206,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=207,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=208,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=209,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=210,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=211,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=212,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=213,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=214,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=215,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=216,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=217,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=218,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=219,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=220,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=221,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=222,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=223,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=224,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=225,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=226,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=227,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=228,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=229,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=230,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=231,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=232,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=233,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=234,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=235,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=236,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=237,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=238,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=239,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=240,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=241,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=242,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=243,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=244,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=245,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=246,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=247,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=248,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=249,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=250,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=251,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=252,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=253,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=254,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=255,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=256,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=257,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=258,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=259,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=260,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=261,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=262,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=263,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=264,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=265,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=266,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=267,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=268,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=269,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=270,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=271,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=272,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=273,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=274,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=275,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=276,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=277,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=278,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=279,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=280,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=281,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=282,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=283,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=284,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=285,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=286,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=287,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=288,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=289,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=290,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=291,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=292,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=293,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=294,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=295,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-account.test/identity/restore?token=TEST123&sample=296,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-account.test/account/verify?user=demo&sample=297,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-account.test/password/reset?continue=%2Faccount&sample=298,1,medium,brand-like-term,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-account.test/security/check?notice=urgent&sample=299,1,medium,multiple-hyphens,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-account.test/user/validate?step=2&sample=300,1,medium,query-parameters,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=301,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=302,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=303,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/security/check?notice=urgent&sample=304,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=305,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=306,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=307,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/password/reset?continue=%2Faccount&sample=308,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=309,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=310,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=311,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/account/verify?user=demo&sample=312,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=313,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=314,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=315,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/identity/restore?token=TEST123&sample=316,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=317,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=318,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=319,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/user/validate?step=2&sample=320,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=321,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=322,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=323,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/security/check?notice=urgent&sample=324,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=325,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=326,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=327,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/password/reset?continue=%2Faccount&sample=328,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=329,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=330,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=331,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/account/verify?user=demo&sample=332,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=333,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=334,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=335,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/identity/restore?token=TEST123&sample=336,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=337,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=338,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=339,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/user/validate?step=2&sample=340,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=341,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=342,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=343,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/security/check?notice=urgent&sample=344,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=345,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=346,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=347,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/password/reset?continue=%2Faccount&sample=348,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=349,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=350,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=351,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/account/verify?user=demo&sample=352,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=353,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=354,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=355,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/identity/restore?token=TEST123&sample=356,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=357,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=358,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=359,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/user/validate?step=2&sample=360,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=361,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=362,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=363,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/security/check?notice=urgent&sample=364,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=365,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=366,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=367,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/password/reset?continue=%2Faccount&sample=368,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=369,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=370,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=371,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/account/verify?user=demo&sample=372,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=373,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=374,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=375,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/identity/restore?token=TEST123&sample=376,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=377,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=378,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=379,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/user/validate?step=2&sample=380,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=381,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=382,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=383,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/security/check?notice=urgent&sample=384,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=385,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=386,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=387,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/password/reset?continue=%2Faccount&sample=388,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=389,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=390,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=391,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/account/verify?user=demo&sample=392,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=393,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=394,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=395,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/identity/restore?token=TEST123&sample=396,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=397,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=398,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=399,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/user/validate?step=2&sample=400,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=401,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=402,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=403,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/security/check?notice=urgent&sample=404,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=405,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=406,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=407,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/password/reset?continue=%2Faccount&sample=408,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=409,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=410,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=411,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/account/verify?user=demo&sample=412,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=413,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=414,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=415,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/identity/restore?token=TEST123&sample=416,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=417,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=418,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=419,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/user/validate?step=2&sample=420,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=421,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=422,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=423,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/security/check?notice=urgent&sample=424,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=425,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=426,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=427,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/password/reset?continue=%2Faccount&sample=428,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=429,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=430,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=431,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/account/verify?user=demo&sample=432,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=433,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=434,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=435,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/identity/restore?token=TEST123&sample=436,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=437,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=438,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=439,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.27/user/validate?step=2&sample=440,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=441,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=442,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-g00gle-secure.test/password/reset?continue=%2Faccount&sample=443,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.88/security/check?notice=urgent&sample=444,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=445,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-wallet-restore.test/identity/restore?token=TEST123&sample=446,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-netf1ix-recover.test/account/verify?user=demo&sample=447,1,high,urgency-language,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.45/password/reset?continue=%2Faccount&sample=448,1,high,documentation-ip,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-micros0ft-confirm.test/security/check?notice=urgent&sample=449,1,high,brand-impersonation,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://secure-social-account-review.test/user/validate?step=2&sample=450,1,high,credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=451,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=452,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/password/reset?continue=%2Faccount&session=expired&sample=453,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=454,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=455,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=456,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/account/verify?user=demo&session=expired&sample=457,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=458,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=459,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=460,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/identity/restore?token=TEST123&session=expired&sample=461,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=462,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=463,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=464,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/user/validate?step=2&session=expired&sample=465,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=466,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=467,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=468,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/security/check?notice=urgent&session=expired&sample=469,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=470,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=471,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=472,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/password/reset?continue=%2Faccount&session=expired&sample=473,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=474,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=475,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=476,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/account/verify?user=demo&session=expired&sample=477,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=478,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=479,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=480,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/identity/restore?token=TEST123&session=expired&sample=481,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=482,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=483,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=484,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/user/validate?step=2&session=expired&sample=485,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=486,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=487,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=488,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/security/check?notice=urgent&session=expired&sample=489,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=490,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=491,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=492,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/password/reset?continue=%2Faccount&session=expired&sample=493,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=494,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=495,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=496,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/account/verify?user=demo&session=expired&sample=497,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=498,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=499,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=500,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/identity/restore?token=TEST123&session=expired&sample=501,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=502,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=503,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=504,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/user/validate?step=2&session=expired&sample=505,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=506,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=507,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=508,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/security/check?notice=urgent&session=expired&sample=509,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=510,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=511,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=512,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/password/reset?continue=%2Faccount&session=expired&sample=513,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=514,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=515,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=516,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/account/verify?user=demo&session=expired&sample=517,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=518,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=519,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=520,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/identity/restore?token=TEST123&session=expired&sample=521,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=522,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=523,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=524,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/user/validate?step=2&session=expired&sample=525,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=526,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=527,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=528,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/security/check?notice=urgent&session=expired&sample=529,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=530,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=531,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=532,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/password/reset?continue=%2Faccount&session=expired&sample=533,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=534,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=535,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=536,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/account/verify?user=demo&session=expired&sample=537,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=538,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=539,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=540,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/identity/restore?token=TEST123&session=expired&sample=541,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=542,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=543,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=544,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/user/validate?step=2&session=expired&sample=545,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=546,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=547,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=548,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/security/check?notice=urgent&session=expired&sample=549,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=550,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=551,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=552,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/password/reset?continue=%2Faccount&session=expired&sample=553,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=554,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=555,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=556,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/account/verify?user=demo&session=expired&sample=557,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=558,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=559,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=560,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/identity/restore?token=TEST123&session=expired&sample=561,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=562,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=563,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=564,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/user/validate?step=2&session=expired&sample=565,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=566,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=567,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=568,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/security/check?notice=urgent&session=expired&sample=569,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=570,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=571,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=572,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/password/reset?continue=%2Faccount&session=expired&sample=573,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=574,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=575,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=576,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/account/verify?user=demo&session=expired&sample=577,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=578,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=579,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=580,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/identity/restore?token=TEST123&session=expired&sample=581,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix.security-check.invalid/account/verify?user=demo&sample=582,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=583,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=584,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/user/validate?step=2&session=expired&sample=585,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet.security-check.invalid/identity/restore?token=TEST123&sample=586,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=587,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle-secure-urgent-account-security.invalid/urgent/password/reset?continue=%2Faccount&verify=required&sample=588,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://192.0.2.88/urgent/security/check?notice=urgent&session=expired&sample=589,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account.security-check.invalid/user/validate?step=2&sample=590,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=591,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://netf1ix-recover-urgent-account-security.invalid/urgent/account/verify?user=demo&verify=required&sample=592,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://198.51.100.64/urgent/password/reset?continue=%2Faccount&session=expired&sample=593,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft.security-check.invalid/security/check?notice=urgent&sample=594,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=595,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://wallet-restore-urgent-account-security.invalid/urgent/identity/restore?token=TEST123&verify=required&sample=596,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://203.0.113.19/urgent/account/verify?user=demo&session=expired&sample=597,1,critical,ip-and-credential-path,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://g00gle.security-check.invalid/password/reset?continue=%2Faccount&sample=598,1,critical,deceptive-subdomain,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://micros0ft-confirm-urgent-account-security.invalid/urgent/security/check?notice=urgent&verify=required&sample=599,1,critical,combined-brand-and-urgency,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+http://social-account-review-urgent-account-security.invalid/urgent/user/validate?step=2&verify=required&sample=600,1,critical,multi-parameter-login,True,"Reserved test domain or documentation-only IP; severity is a test label, not a real-world verdict."
+https://www.example.com/sample/page-0,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-1,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-2,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-3,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-4,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-5,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-6,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-7,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-8,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-9,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-10,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-11,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-12,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-13,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-14,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-15,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-16,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-17,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-18,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-19,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-20,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-21,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-22,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-23,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-24,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-25,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-26,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-27,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-28,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-29,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-30,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-31,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-32,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-33,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-34,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-35,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-36,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-37,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-38,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-39,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-40,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-41,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-42,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-43,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-44,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-45,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-46,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-47,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-48,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-49,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-50,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-51,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-52,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-53,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-54,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-55,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-56,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-57,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-58,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-59,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-60,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-61,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-62,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-63,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-64,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-65,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-66,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-67,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-68,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-69,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-70,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-71,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-72,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-73,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-74,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-75,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-76,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-77,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-78,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-79,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-80,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-81,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-82,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-83,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-84,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-85,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-86,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-87,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-88,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-89,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-90,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-91,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-92,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-93,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-94,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-95,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-96,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-97,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-98,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-99,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-100,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-101,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-102,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-103,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-104,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-105,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-106,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-107,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-108,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-109,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-110,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-111,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-112,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-113,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-114,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-115,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-116,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-117,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-118,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-119,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-120,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-121,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-122,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-123,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-124,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-125,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-126,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-127,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-128,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-129,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-130,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-131,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-132,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-133,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-134,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-135,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-136,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-137,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-138,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-139,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-140,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-141,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-142,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-143,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-144,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-145,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-146,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-147,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-148,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-149,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-150,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-151,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-152,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-153,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-154,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-155,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-156,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-157,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-158,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-159,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-160,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-161,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-162,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-163,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-164,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-165,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-166,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-167,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-168,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-169,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-170,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-171,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-172,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-173,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-174,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-175,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-176,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-177,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-178,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-179,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-180,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-181,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-182,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-183,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-184,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-185,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-186,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-187,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-188,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-189,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-190,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-191,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-192,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-193,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-194,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-195,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-196,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-197,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-198,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-199,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-200,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-201,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-202,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-203,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-204,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-205,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-206,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-207,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-208,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-209,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-210,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-211,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-212,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-213,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-214,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-215,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-216,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-217,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-218,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-219,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-220,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-221,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-222,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-223,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-224,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-225,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-226,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-227,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-228,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-229,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-230,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-231,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-232,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-233,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-234,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-235,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-236,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-237,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-238,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-239,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-240,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-241,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-242,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-243,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-244,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-245,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-246,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-247,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-248,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-249,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-250,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-251,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-252,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-253,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-254,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-255,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-256,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-257,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-258,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-259,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-260,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-261,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-262,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-263,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-264,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-265,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-266,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-267,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-268,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-269,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-270,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-271,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-272,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-273,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-274,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-275,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-276,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-277,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-278,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-279,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-280,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-281,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-282,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-283,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-284,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-285,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-286,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-287,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-288,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-289,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://www.example.com/sample/page-290,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://docs.example.org/sample/page-291,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://status.example.net/sample/page-292,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://shop.example.com/sample/page-293,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://help.example.org/sample/page-294,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://blog.example.net/sample/page-295,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://portal.example.com/sample/page-296,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://support.example.org/sample/page-297,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://news.example.net/sample/page-298,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
+https://learn.example.com/sample/page-299,0,benign_reference,neutral-reference,True,Reserved example domain for testing only; not a guarantee about any real website.
