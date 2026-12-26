@@ -1,0 +1,2 @@
+# Python standard library only (csv, sqlite3, argparse, pathlib, urllib.parse)
+# Python 3.10+ recommended

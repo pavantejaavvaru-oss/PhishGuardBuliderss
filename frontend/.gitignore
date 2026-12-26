@@ -1,0 +1,19 @@
+node_modules
+node_modules - Copy/
+.env
+.env.*
+!.env.example
+dist
+dist - Copy/
+build
+* - Copy.*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+__pycache__
+*.pyc
+*.log
+temp/*

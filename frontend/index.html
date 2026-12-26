@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishGuard — Cybersecurity Threat Intelligence Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="pg-scan-line" aria-hidden="true"></div>
+    <svg class="pg-bg-shield" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="pgBgGlow" cx="50%" cy="48%" r="52%">
+          <stop offset="0%" stop-color="#FF1744" stop-opacity="0.34" />
+          <stop offset="65%" stop-color="#FF3D71" stop-opacity="0.1" />
+          <stop offset="100%" stop-color="#080B14" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="130" cy="130" r="115" fill="url(#pgBgGlow)" />
+      <path d="M10 130 H52 M208 130 H250 M130 10 V38 M130 222 V250 M42 52 L68 74 M218 52 L192 74" stroke="#FF3D71" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4" />
+      <path d="M130 28 L206 58 V124 C206 176 172 214 130 232 C88 214 54 176 54 124 V58 L130 28 Z" stroke="#FF1744" stroke-width="2.2" fill="#111827" fill-opacity="0.55" />
+      <path d="M130 44 L191 69 V123 C191 166 163 198 130 214 C97 198 69 166 69 123 V69 L130 44 Z" stroke="#FF3D71" stroke-width="1.3" stroke-opacity="0.8" />
+      <path d="M130 62 L174 80 V121 C174 154 153 180 130 192 C107 180 86 154 86 121 V80 L130 62 Z" stroke="#FF3D71" stroke-width="1" stroke-opacity="0.4" />
+    </svg>
+    <div id="root"></div>
+    <script type="module" src="/app/main.tsx"></script>
+  </body>
+</html>

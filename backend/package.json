@@ -1,0 +1,20 @@
+{
+  "name": "phishguard-backend",
+  "version": "2.0.0",
+  "description": "PhishGuard — Cybersecurity Threat Intelligence & Explainable Phishing Detection API",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "ioredis": "^6.2.0"
+  }
+}
