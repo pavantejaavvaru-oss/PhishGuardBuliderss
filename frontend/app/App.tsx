@@ -198,7 +198,7 @@ export function App() {
           )}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
             <a
-              href="/api/auth/google"
+              href={`${import.meta.env.VITE_API_URL || ""}/api/auth/google`}
               className="btn"
               style={{
                 width: '100%',
@@ -219,7 +219,7 @@ export function App() {
             </a>
 
             <a
-              href="/api/auth/github"
+             href={`${import.meta.env.VITE_API_URL || ""}/api/auth/github`}
               className="btn"
               style={{
                 width: '100%',
