@@ -22,6 +22,7 @@ import authRoutes from './routes/auth.routes.js';
 import referenceRoutes from './routes/reference.routes.js';
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = Number(process.env.PORT) || 3001;
 const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:4173';
 
