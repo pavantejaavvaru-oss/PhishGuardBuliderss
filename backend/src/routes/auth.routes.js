@@ -152,9 +152,11 @@ router.get('/google/callback', authLimiter, async (req, res) => {
         grant_type: 'authorization_code',
       }),
     });
-    if (!tokenRes.ok) {
-      return redirectAuthError(res, 'google_token_failed');
-    }
+   if (!tokenRes.ok) {
+  const errBody = await tokenRes.text();
+  console.error('Google token error:', tokenRes.status, errBody);
+  return redirectAuthError(res, 'google_token_failed');
+}
     const tokenJson = await tokenRes.json();
     if (!tokenJson.access_token) {
       return redirectAuthError(res, 'google_token_failed');
