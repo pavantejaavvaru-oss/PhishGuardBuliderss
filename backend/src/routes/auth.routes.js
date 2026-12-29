@@ -49,8 +49,8 @@ function getProviderConfig() {
 function setSessionCookie(res, token) {
   res.cookie(SESSION_COOKIE_NAME, token, {
     httpOnly: true,
-    sameSite: 'lax',
-    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'none',
+    secure: true,
     path: '/',
     maxAge: SESSION_TTL_MS,
   });
